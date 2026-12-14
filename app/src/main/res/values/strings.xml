@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Demo</string>
+    <string name="userImageDescription">User Profile Image</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="retry">Retry</string>
+    <string name="no_users_found">No users found</string>
+    <string name="user_details_not_found">User details not found</string>
+    <string name="user_details">User Details</string>
+    <string name="back">Back</string>
+</resources>
