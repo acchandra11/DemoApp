@@ -37,8 +37,8 @@ The project includes testing for different application layers:
 - Jetpack Compose UI tests.
 
 **Application Screenshots**
-Users List Screen
-<img width="340" height="720" alt="Screenshot_20261212_232811" src="https://github.com/user-attachments/assets/25a4c6c1-62e3-4b19-8fbf-bf3f5277a995" />
-
+Users List Screen & 
 User Details Screen
+
+<img width="340" height="720" alt="Screenshot_20261212_232811" src="https://github.com/user-attachments/assets/25a4c6c1-62e3-4b19-8fbf-bf3f5277a995" />
 <img width="340" height="720" alt="Screenshot_20261212_232751" src="https://github.com/user-attachments/assets/8cac0cc4-59b1-49eb-a892-2f1881bc8034" />
